@@ -1,0 +1,6 @@
+{
+  "name": "NeoCalc",
+  "description": "An authentic iOS Cupertino-styled calculator featuring tactile animated buttons, active operator inversion, swipe-to-delete gestures, scientific functions, and unit converter.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
